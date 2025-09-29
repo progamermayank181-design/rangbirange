@@ -18,15 +18,15 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
-        <script type="text/javascript">
-          var atOptions = {
+        <script type="text/javascript" dangerouslySetInnerHTML={{ __html: `
+          atOptions = {
             'key' : 'ba7829d60cb64fb51c2b4f351a9f67b6',
             'format' : 'iframe',
             'height' : 50,
             'width' : 320,
             'params' : {}
           };
-        </script>
+        `}} />
         <script type="text/javascript" src="//www.topcreativeformat.com/ba7829d60cb64fb51c2b4f351a9f67b6/invoke.js"></script>
       </head>
       <body className="font-body antialiased">
